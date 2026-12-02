@@ -1,5 +1,7 @@
 # Comparative Evaluation of Energy Efficiency in Large Language Models: *Analyzing Improvements Across Incremental Versions in Inference Tasks*
 
+**Read online:** [adam-bouafia.github.io/Comparative-Evaluation-of-Energy-Efficiency-in-LLM](https://adam-bouafia.github.io/Comparative-Evaluation-of-Energy-Efficiency-in-LLM/)
+
 This experiment is a group project for the GreenLab course, under the Computer Science Master's programme at VU Amsterdam.
 
 ## Experiment Candidates
